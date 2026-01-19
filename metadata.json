@@ -1,0 +1,7 @@
+{
+  "name": "Halesowen Help",
+  "description": "A comprehensive student success platform for Halesowen College students, featuring AI-powered study tools, campus guides, and mental health resources.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
